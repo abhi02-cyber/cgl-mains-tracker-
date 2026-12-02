@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#3157d5"><title>Dashboard | SSC CGL Tracker</title><link rel="stylesheet" href="style.css"></head><body data-page="dashboard"><main class="shell"><div class="top"><div class="brand">SSC CGL <span>MAINS</span> TRACKER</div><div class="date" id="todayLabel"></div></div>
+<nav class="nav">
+<a href="dashboard.html" data-page="dashboard">Dashboard</a>
+<a href="mocks.html" data-page="mocks">Mock Tracker</a>
+<a href="topics.html" data-page="topics">Topic Targets</a>
+<a href="daily.html" data-page="daily">Daily Targets</a>
+<a href="hours.html" data-page="hours">Study Hours</a>
+</nav>
+<header><h1>Preparation Dashboard</h1><p class="sub">Your SSC CGL Mains progress at a glance.</p></header>
+<div class="grid">
+<div class="card span-3"><div class="muted">Topic checkpoints</div><div class="stat" id="dashTopics">0/0</div><div class="progress"><i id="dashTopicBar"></i></div><div class="muted" id="dashTopicPct">0%</div></div>
+<div class="card span-3"><div class="muted">Mocks attempted</div><div class="stat" id="dashMocks">0</div><div class="muted">Full + Sectional</div></div>
+<div class="card span-3"><div class="muted">Today's study hours</div><div class="stat" id="dashHours">0/12</div><div class="muted">Manual hour ticks</div></div>
+<div class="card span-3"><div class="muted">Daily targets</div><div class="stat" id="dashDaily">0/3</div><div class="muted">Completed today</div></div>
+<div class="card span-8"><h2>Full Mock Score Trend</h2><canvas id="dashChart" class="chart"></canvas></div>
+<div class="card span-4"><h2>Quick Actions</h2><div class="stack"><a class="btn" href="mocks.html">Add a mock</a><a class="btn secondary" href="topics.html">Update topic progress</a><a class="btn secondary" href="daily.html">Today's targets</a><a class="btn secondary" href="hours.html">Tick study hours</a></div></div>
+<div class="card span-12"><h2>Recent Mock Records</h2><div id="recentMocks"></div></div>
+</div><footer class="muted" style="text-align:center;padding:28px 0 8px">Your preparation, one day at a time · Data saved in this browser</footer></main><script src="app.js"></script></body></html>

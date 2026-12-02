@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#3157d5"><title>Mock Tracker | SSC CGL Tracker</title><link rel="stylesheet" href="style.css"></head><body data-page="mocks"><main class="shell"><div class="top"><div class="brand">SSC CGL <span>MAINS</span> TRACKER</div><div class="date" id="todayLabel"></div></div>
+<nav class="nav">
+<a href="dashboard.html" data-page="dashboard">Dashboard</a>
+<a href="mocks.html" data-page="mocks">Mock Tracker</a>
+<a href="topics.html" data-page="topics">Topic Targets</a>
+<a href="daily.html" data-page="daily">Daily Targets</a>
+<a href="hours.html" data-page="hours">Study Hours</a>
+</nav>
+<header><h1>Mock Test Tracker</h1><p class="sub">Full mocks are scheduled Saturday, Sunday and Monday. Sectional mocks are for Tuesday to Friday.</p></header>
+<div class="grid">
+<div class="card span-12">
+<h2>Add Mock Analysis</h2>
+<form id="mockForm" class="stack">
+<div class="fields"><label>Mock type<select id="mockType"><option value="Full">Full Mock</option><option value="Sectional">Sectional Mock</option></select></label><label>Mock date<input type="date" id="mockDate" required></label><label>Mock name / test number<input id="mockName" placeholder="e.g. Mock 01"></label></div>
+<div id="fullFields"><h3>Full Mock Marks</h3><div class="notice">Main paper: 130 questions · 390 marks. Computer is qualifying and counted separately.</div><div class="fields" style="margin-top:12px"><label>Maths / 90<input type="number" id="markMaths" min="0" max="90" value="0"></label><label>Reasoning / 90<input type="number" id="markReasoning" min="0" max="90" value="0"></label><label>English / 135<input type="number" id="markEnglish" min="0" max="135" value="0"></label><label>GS / 75<input type="number" id="markGS" min="0" max="75" value="0"></label><label>Computer / 60<input type="number" id="markComputer" min="0" max="60" value="0"></label><label>Computer qualifying cutoff<input type="number" id="computerCutoff" min="0" max="60" value="0"></label></div><p class="muted" id="computerNote">Computer PASS/FAIL is calculated using the cutoff you enter. Set the cutoff according to the applicable notification / your target.</p></div>
+<div id="sectionFields" hidden><h3>Sectional Mock Marks</h3><div class="fields two"><label>Subject<select id="sectionSubject"><option>Maths</option><option>Reasoning</option><option>English</option><option>GS</option><option>Computer</option></select></label><label>Score obtained<input type="number" id="sectionScore" min="0" value="0"></label></div><p class="muted">Maximum marks: Maths 90, Reasoning 90, English 135, GS 75, Computer 60.</p></div>
+<div><h3>10 Silly Mistake Entries</h3><div id="mistakeRows"></div></div>
+<button class="btn" type="submit">Save Mock Analysis</button>
+</form></div>
+<div class="card span-12"><h2>Full Mock Score Trend</h2><canvas id="mockChart" class="chart"></canvas></div>
+<div class="card span-12"><h2>Mock History & Analysis</h2><div id="mockHistory"></div></div>
+</div><footer class="muted" style="text-align:center;padding:28px 0 8px">Your preparation, one day at a time · Data saved in this browser</footer></main><script src="app.js"></script></body></html>

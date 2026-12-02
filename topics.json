@@ -1,0 +1,262 @@
+{
+  "Maths": {
+    "Arithmetic": [
+      "Percentage",
+      "Ratio & Proportion",
+      "Average",
+      "Profit & Loss",
+      "Discount",
+      "Simple & Compound Interest",
+      "Partnership",
+      "Mixture & Alligation",
+      "Time & Work",
+      "Time, Speed & Distance",
+      "Number System",
+      "Simplification"
+    ],
+    "Advanced Maths": [
+      "Algebra",
+      "Geometry",
+      "Mensuration 2D",
+      "Mensuration 3D",
+      "Trigonometry",
+      "Height & Distance",
+      "Coordinate Geometry",
+      "Surds & Indices"
+    ],
+    "Statistics & Probability": [
+      "Data Interpretation",
+      "Tables",
+      "Bar Graph",
+      "Pie Chart",
+      "Histogram",
+      "Frequency Polygon",
+      "Mean",
+      "Median",
+      "Mode",
+      "Standard Deviation",
+      "Variance",
+      "Probability"
+    ]
+  },
+  "Reasoning": {
+    "General Reasoning": [
+      "Analogy",
+      "Classification",
+      "Series (Number, Alphabet, Figure)",
+      "Coding-Decoding",
+      "Blood Relation",
+      "Direction & Distance",
+      "Ranking & Order",
+      "Syllogism",
+      "Venn Diagram",
+      "Mathematical Operations",
+      "Missing Number",
+      "Puzzle",
+      "Seating Arrangement",
+      "Statement & Conclusion",
+      "Statement & Assumption",
+      "Non-Verbal Reasoning",
+      "Paper Folding & Cutting",
+      "Mirror & Water Image",
+      "Embedded Figures"
+    ],
+    "Special Topics": [
+      "Counting Figures",
+      "Clock",
+      "Calendar",
+      "New Type Questions"
+    ]
+  },
+  "English": {
+    "Vocabulary": [
+      "Synonyms",
+      "Antonyms",
+      "Homonyms",
+      "One Word Substitution",
+      "Idioms & Phrases",
+      "Spelling / Misspelt Words",
+      "Correct Word Usage"
+    ],
+    "Grammar": [
+      "Parts of Speech",
+      "Noun",
+      "Pronoun",
+      "Verb",
+      "Adjective",
+      "Adverb",
+      "Preposition",
+      "Conjunction",
+      "Articles",
+      "Tense",
+      "Subject-Verb Agreement",
+      "Modals",
+      "Conditional Sentences",
+      "Determiners",
+      "Question Tags",
+      "Non-finite Verbs",
+      "Phrasal Verbs"
+    ],
+    "Sentence Transformation": [
+      "Active & Passive Voice",
+      "Direct & Indirect Speech",
+      "Sentence Structure",
+      "Sentence Completion"
+    ],
+    "Rearrangement": [
+      "Para Jumbles",
+      "Sentence Rearrangement",
+      "Shuffling of Sentence Parts"
+    ],
+    "Practice Section": [
+      "Mixed Grammar Questions",
+      "Mixed Vocabulary Questions",
+      "Previous Year Questions (PYQ)",
+      "New Pattern Questions"
+    ]
+  },
+  "GS": {
+    "History": [
+      "Ancient History",
+      "Medieval History",
+      "Modern History",
+      "Indian Freedom Movement",
+      "Important Battles",
+      "Historical Dynasties & Rulers"
+    ],
+    "Indian Polity": [
+      "Indian Constitution",
+      "Preamble",
+      "Fundamental Rights & Duties",
+      "Directive Principles of State Policy",
+      "President & Vice-President",
+      "Prime Minister & Council of Ministers",
+      "Parliament",
+      "Supreme Court & High Courts",
+      "Governor & Chief Minister",
+      "Constitutional Bodies",
+      "Important Articles & Amendments",
+      "Panchayati Raj"
+    ],
+    "Geography": [
+      "Physical Geography",
+      "Indian Geography",
+      "World Geography",
+      "Rivers & Lakes",
+      "Mountains & Plateaus",
+      "Climate & Monsoon",
+      "Soil & Agriculture",
+      "Minerals & Industries",
+      "National Parks & Wildlife Sanctuaries"
+    ],
+    "Economics": [
+      "Basic Economics",
+      "Indian Economy",
+      "National Income",
+      "Banking System & RBI",
+      "Money & Inflation",
+      "Budget & Taxation",
+      "Economic Planning",
+      "Poverty & Unemployment",
+      "Government Economic Schemes"
+    ],
+    "General Science": [
+      "Physics: Motion, Force, Work & Energy, Heat, Light, Sound, Electricity",
+      "Chemistry: Elements, Compounds, Acids & Bases, Metals & Non-metals, Chemical Reactions",
+      "Biology: Human Body, Nutrition, Diseases, Vitamins, Cells, Genetics, Plant & Animal Biology"
+    ],
+    "Art & Culture": [
+      "Indian Classical Dances",
+      "Folk Dances",
+      "Music & Musical Instruments",
+      "Paintings",
+      "Architecture & Monuments",
+      "Festivals",
+      "UNESCO Heritage Sites",
+      "Literature & Languages"
+    ],
+    "Static GK": [
+      "Books & Authors",
+      "Awards & Honours",
+      "Important Days",
+      "National Symbols",
+      "First in India & World",
+      "Sports & Trophies",
+      "Important Organizations",
+      "Countries, Capitals & Currencies"
+    ],
+    "Environment": [
+      "Ecology & Ecosystem",
+      "Biodiversity",
+      "Pollution",
+      "Climate Change",
+      "Environmental Conventions",
+      "Conservation & Protected Areas"
+    ],
+    "Current Affairs": [
+      "National Affairs",
+      "International Affairs",
+      "Government Schemes",
+      "Important Appointments",
+      "Awards & Honours",
+      "Sports Current Affairs",
+      "Science & Technology",
+      "Summits & Reports"
+    ]
+  },
+  "Computer": {
+    "Computer Fundamentals": [
+      "Organization of Computer",
+      "Generation of Computers",
+      "Types of Computers",
+      "CPU",
+      "Input Devices",
+      "Output Devices",
+      "Computer Memory",
+      "Primary & Secondary Memory",
+      "Memory Units",
+      "Backup Devices",
+      "Computer Ports",
+      "Windows Explorer",
+      "Keyboard Shortcuts"
+    ],
+    "Software & MS Office": [
+      "Hardware & Software",
+      "Types of Software",
+      "Operating System",
+      "Windows Operating System",
+      "MS Word",
+      "MS Excel",
+      "MS PowerPoint",
+      "File Extensions",
+      "Computer Languages & Translators"
+    ],
+    "Internet & E-mail": [
+      "Internet Basics",
+      "Web Browsing & Searching",
+      "Web Browser & Search Engine",
+      "Downloading & Uploading",
+      "E-mail Account Management",
+      "E-mail Protocols",
+      "E-Banking",
+      "Digital Payments"
+    ],
+    "Networking & Cyber Security": [
+      "Computer Networks",
+      "Types of Networks (LAN, MAN, WAN)",
+      "Networking Devices",
+      "Network Topologies",
+      "Network Protocols",
+      "IP Address",
+      "Internet & Intranet",
+      "Cyber Security Basics",
+      "Hacking",
+      "Computer Virus",
+      "Worms & Trojan",
+      "Malware",
+      "Phishing",
+      "Network Security Threats",
+      "Preventive Measures"
+    ]
+  }
+}
