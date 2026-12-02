@@ -10,7 +10,17 @@ function el(id){return document.getElementById(id)}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function getPath(obj,path,def){return path.split('.').reduce((a,k)=>a&&a[k]!==undefined?a[k]:undefined,obj)??def}
 function nav(){let page=document.body.dataset.page;document.querySelectorAll('.nav a').forEach(a=>{if(a.dataset.page===page)a.classList.add('active')});let d=el('todayLabel');if(d)d.textContent=new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
-function init(){nav();({dashboard,topicsPage,mocksPage,dailyPage,hoursPage}[document.body.dataset.page]||(()=>{}))()}
+function init(){
+  nav();
+  const pages = {
+    dashboard: dashboard,
+    topics: topicsPage,
+    mocks: mocksPage,
+    daily: dailyPage,
+    hours: hoursPage
+  };
+  (pages[document.body.dataset.page] || (()=>{}))();
+}
 function topicStats(){let total=0,done=0;Object.entries(TOPICS).forEach(([s,groups])=>Object.entries(groups).forEach(([g,arr])=>arr.forEach((t,i)=>{let x=getPath(db,`topics.${s}.${g}.${i}`,{});let dual=s==='English'&&g==='Grammar';total+=dual?2:1;done+=dual?((x.read?1:0)+(x.practice?1:0)):(x.done?1:0)})));return {total,done}}
 function progress(done,total){return total?Math.round(done/total*100):0}
 function dashboard(){let ts=topicStats(),mocks=db.mocks||[],days=db.daily||{},hours=db.hours||{};let completedToday=(days[today()]?.pqrs?1:0)+(days[today()]?.cloze?1:0)+(days[today()]?.calculation?1:0);let h=(hours[today()]||[]).filter(Boolean).length;
